@@ -5,7 +5,6 @@ export const locators = {
     },
 
     search: {
-        searchButton: "#searchbox_homepage [type='submit']",
-        searchInput: '#searchbox_input',
+        searchInput: "textarea[name='q']",
     },
 };
