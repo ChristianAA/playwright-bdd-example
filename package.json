@@ -18,9 +18,9 @@
         "clean:all": "npm run clean && rm -rf node_modules packages/*/node_modules"
     },
     "dependencies": {
-        "@playwright/test": "1.60",
+        "@playwright/test": "1.66.1",
         "@types/node": "24.10.1",
-        "playwright-bdd": "9.0.0",
+        "playwright-bdd": "10.0.0",
         "typescript": "5.9.3",
         "prettier": "3.6.2",
         "playwright-extra": "4.3.6",

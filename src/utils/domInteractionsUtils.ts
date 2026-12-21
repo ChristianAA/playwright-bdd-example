@@ -7,6 +7,10 @@ export const domInteractionsUtils = {
         await locator.fill(value);
     },
 
+    pressEnter: async (page: Page, selector: string): Promise<void> => {
+        await page.locator(selector).press('Enter');
+    },
+
     click: async (page: Page, selector: string): Promise<void> => {
         await page.locator(selector).click();
     },

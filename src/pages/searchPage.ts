@@ -15,6 +15,6 @@ export class SearchPage extends BasePage {
 
     async searchResults(text: string): Promise<void> {
         await domInteractionsUtils.clearInputAndType(this.page, this.locators.searchInput, text);
-        await domInteractionsUtils.click(this.page, this.locators.searchButton);
+        await domInteractionsUtils.pressEnter(this.page, this.locators.searchInput);
     }
 }
